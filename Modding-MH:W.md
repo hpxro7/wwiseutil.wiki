@@ -30,9 +30,11 @@ Currently, the `wwiseutil` tool only supports replacing in `.wem` files. So, we 
 2. Click `Open` and navigate to the target SoundBank(`.nbnk`) or File Package(`.npck`) that you want to modify. Keep note of the path to the file, excluding everything at and before `chunkN\`, e.g. `sound\wwise\Windows\em118_se.nbnk`.
 3. Click on the `.wem` that you want to replace.
 4. Click `Replace`. Select the `.wem` that you want to replace into this slot. This can be larger or smaller than the original. Just make sure that you don't manually pad the wem; the tool will automatically take care of that.
-5. Hit `Save`. You'll want to save your file to the root MH:W directory, followed by `nativePc\` then followed by the relative path you took note of earlier. For example, in my case it would be `C:\Program Files (x86)\Steam\steamapps\common\Monster Hunter World\nativePC\sound\wwise\Windows\em118_se.nbnk`.
+5. Hit `Save`. You'll want to save your file to the root MH:W directory, followed by `nativePc\` then followed by the relative path you took note of earlier. You may need to create new folders to do this. For example, in my case I would save my file to:
 
-MH:W looks into this folder before loading any assets. If a file exists there, it will load up that file instead of using the asset baked into the original `chunkN.bin`. You're audio mod should now be ready! Depending on the asset you modified, you may either have to reload your map, or restart the entire game. Enjoy, and do [file a bug](https://github.com/hpxro7/wwiseutil/issues/new) if you run into any issues.
+```C:\Program Files (x86)\Steam\steamapps\common\Monster Hunter World\nativePC\sound\wwise\Windows\em118_se.nbnk```
+
+MH:W looks into the `nativePc` folder before loading any assets. If a file exists there, it will load up that file instead of using the asset baked into the original `chunkN.bin`. Your audio mod should now be ready! Depending on the asset you modified, you may either have to reload your map, or restart the entire game. Enjoy, and do [file a bug](https://github.com/hpxro7/wwiseutil/issues/new) if you run into any issues.
 
 ## Extracting Audio
 __WIP__

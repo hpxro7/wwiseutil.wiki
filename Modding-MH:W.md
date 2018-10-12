@@ -1,0 +1,40 @@
+## Introduction
+This wiki goes through the steps needed to extract and replace sound assets in Monster Hunter: World. This page is still __very much__ a work in progress, and will be updated over time.
+
+The primary containers of sound assets in MH:W are SoundBanks(`.nbnk`) and File Packages(`.npck`). The actual sound assets within these containers are `.wem`s (Wwise Encoded Media), which can be encoded in Vorbis, XMA, or WAV. These are proprietary file formats that are created by the AudioKinetic's [Wwise](https://www.audiokinetic.com/products/wwise/) program.
+
+The `wwiseutil` tool can be used to inspect, extract and modify these containers.
+
+## Prerequisites
+* Vuze's [WorldChunkTool](https://www.nexusmods.com/monsterhunterworld/mods/6)
+* [wwiseutil-gui](https://github.com/hpxro7/wwiseutil/releases)
+* [Audacity](https://www.audacityteam.org/download/)
+* (_Optional_) HCS's [ww2ogg](https://github.com/hcs64/ww2ogg/releases)
+
+## Setup
+1. Go to your MH:W folder. This is usually at `C:\Program Files (x86)\Steam\steamapps\common\Monster Hunter World`.
+2. Copy `oo2core_5_win64.dll` to the `chunk` folder.
+3. Open the `chunk` folder.
+4. Copy `WorldChunkTool.exe` to this folder.
+5. Drap and drop each `chunkN.bn` file onto `WorldChunkTool.exe`. This can take a long time and take up a lot of space on your machine.
+
+The assets are now available in the created chunk folders. From a given extracted chunk folder, audio assets can generally be found in `chunkN\sound\wwise\Windows`.
+
+## Replacing Audio
+
+### Preparing the Target Audio
+Currently, the `wwiseutil` tool only supports replacing in `.wem` files. So, we first have to convert our audio/music from it's original format (e.g. `.mp3` or `.ogg`). Audiokinetic's [Wwise](https://www.audiokinetic.com/download/) program can be used to convert any `.wav` of your choice into the `.wem` format for audio replacement. If the format of your original audio is not already a `.wav`, you can easily have it converted with Audacity. You can follow the instructions found in [this video](https://www.youtube.com/watch?v=39Oeb4GvxEc) to then convert any `.wav` file into a `.wem`.
+
+### Replacing `wem`s
+1. Open up `wwiseutil-gui.exe`.
+2. Click `Open` and navigate to the target SoundBank(`.nbnk`) or File Package(`.npck`) that you want to modify. Keep note of the path to the file, excluding everything at and before `chunkN\`, e.g. `sound\wwise\Windows\em118_se.nbnk`.
+3. Click on the `.wem` that you want to replace.
+4. Click `Replace`. Select the `.wem` that you want to replace into this slot. This can be larger or smaller than the original. Just make sure that you don't manually pad the wem; the tool will automatically take care of that.
+5. Hit `Save`. You'll want to save your file to the root MH:W directory, followed by `nativePc\` then followed by the relative path you took note of earlier. For example, in my case it would be `C:\Program Files (x86)\Steam\steamapps\common\Monster Hunter World\nativePC\sound\wwise\Windows\em118_se.nbnk`.
+
+MH:W looks into this folder before loading any assets. If a file exists there, it will load up that file instead of using the asset baked into the original `chunkN.bin`. You're audio mod should now be ready! Depending on the asset you modified, you may either have to reload your map, or restart the entire game. Enjoy, and do [file a bug](https://github.com/hpxro7/wwiseutil/issues/new) if you run into any issues.
+
+## Extracting Audio
+__WIP__
+
+Instructions to be added later.

@@ -22,7 +22,7 @@ The assets are now available in the created chunk folders. From a given extracte
 
 ## Replacing Audio
 
-### Preparing the Target Audio
+### Preparing Your Custom Audio
 Currently, the `wwiseutil` tool only supports replacing in `.wem` files. So, we first have to convert our audio/music from it's original format (e.g. `.mp3` or `.ogg`). Audiokinetic's [Wwise](https://www.audiokinetic.com/download/) program can be used to convert any `.wav` of your choice into the `.wem` format for audio replacement. If the format of your original audio is not already a `.wav`, you can easily have it converted with Audacity. You can follow the instructions found in [this video](https://www.youtube.com/watch?v=39Oeb4GvxEc) to then convert any `.wav` file into a `.wem`.
 
 ### Replacing `wem`s

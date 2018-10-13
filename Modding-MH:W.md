@@ -1,6 +1,8 @@
 ## Introduction
 This wiki goes through the steps needed to extract and replace sound assets in Monster Hunter: World. This page is still __very much__ a work in progress, and will be updated over time.
 
+By following the instructions below, you can extract or replace in-game background music, sound effects (environmental, monster, weapon, etc.) and voice lines.
+
 The primary containers of sound assets in MH:W are SoundBanks(`.nbnk`) and File Packages(`.npck`). The actual sound assets within these containers are `.wem`s (Wwise Encoded Media), which can be encoded in Vorbis, XMA, or WAV. These are proprietary file formats that are created by the AudioKinetic's [Wwise](https://www.audiokinetic.com/products/wwise/) program.
 
 The `wwiseutil` tool can be used to inspect, extract and modify these containers.
@@ -22,7 +24,7 @@ The assets are now available in the created chunk folders. From a given extracte
 
 ## Replacing Audio
 
-### Preparing Your Custom Audio
+### Preparing Custom Audio
 Currently, the `wwiseutil` tool only supports replacing in `.wem` files. So, we first have to convert our audio/music from it's original format (e.g. `.mp3` or `.ogg`). Audiokinetic's [Wwise](https://www.audiokinetic.com/download/) program can be used to convert any `.wav` of your choice into the `.wem` format for audio replacement. If the format of your original audio is not already a `.wav`, you can easily have it converted with Audacity. You can follow the instructions found in [this video](https://www.youtube.com/watch?v=39Oeb4GvxEc) to then convert any `.wav` file into a `.wem`.
 
 ### Replacing `wem`s

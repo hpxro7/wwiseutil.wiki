@@ -26,7 +26,7 @@ The assets are now available in the created chunk folders. From a given extracte
 
 An ongoing project to map `.nbnk` and `.npck` files and the wems inside them to labelled in-game audio can be found in this [spreadsheet](https://docs.google.com/spreadsheets/d/10A_YEfm7KV0ATw7uD-3_o_ZOGSlGXtzWWMGXKs_neYM/edit#gid=1168572388). The name of the containers with specific `wem` information are at the bottom, with "BankLevel" containing an overview of what each `.npck` or `.nbnk` is used for. Thanks to **elliotbw** and **Asterisk** for creating and moderating this spreadsheet. Thanks also to the following contributors and the rest of the [MH:W modding discord](https://discord.gg/gJwMdhK) community who worked on this labeling project: _NaGel, ThePlotHole, JunkBunny_.
 
-In general monster, environmental, weapon and voice audio live in `.nbnk` files. Each monster or weapon usually has all of its assets (minus background music) in a single `.nbnk`. Larger audio assets like background music live in `.pck` files.
+In general, monster, environmental, weapon and voice audio live in `.nbnk` files. Each monster or weapon usually has all of its assets (minus background music) in a single `.nbnk`. Larger audio assets like background music generally live in `.npck` files.
 
 ## Replacing Audio
 

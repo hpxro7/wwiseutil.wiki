@@ -45,7 +45,6 @@ Currently, the `wwiseutil` tool only supports replacing in `.wem` files. So, we 
 MH:W looks into the `nativePc` folder before loading any assets. If a file exists there, it will load up that file instead of using the asset baked into the original `chunkN.bin`. Your audio mod should now be ready! Depending on the asset you modified, you may either have to reload your map, or restart the entire game. Enjoy, and do [file a bug](https://github.com/hpxro7/wwiseutil/issues/new) if you run into any issues.
 
 ## Extracting Audio
-__WIP__
 
 ### Unpacking Wems
 1. Open up `wwiseutil-gui.exe`.

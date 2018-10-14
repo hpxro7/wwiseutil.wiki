@@ -11,7 +11,7 @@ The `wwiseutil` tool can be used to inspect, extract and modify these containers
 * Vuze's [WorldChunkTool](https://www.nexusmods.com/monsterhunterworld/mods/6)
 * [wwiseutil-gui](https://github.com/hpxro7/wwiseutil/releases)
 * [Audacity](https://www.audacityteam.org/download/)
-* (_Optional_) HCS's [ww2ogg](https://github.com/hcs64/ww2ogg/releases)
+* HCS's [ww2ogg](https://github.com/hcs64/ww2ogg/releases)
 
 ## Setup
 1. Go to your MH:W folder. This is usually at `C:\Program Files (x86)\Steam\steamapps\common\Monster Hunter World`.
@@ -47,4 +47,17 @@ MH:W looks into the `nativePc` folder before loading any assets. If a file exist
 ## Extracting Audio
 __WIP__
 
-Instructions to be added later.
+### Unpacking Wems
+1. Open up `wwiseutil-gui.exe`.
+2. Click `Open` and navigate to the target SoundBank(`.nbnk`) or File Package(`.npck`) that you want to unpack.
+3. Click on `Export Wems` and select a _directory_ that you want the `.wem`s to unpack into. There could be a lot of wems unpacked, so you might want to create a new directory to keep things organized.
+
+### Converting Wems into a Playable Format
+Note that this step will eventually be taken care of by `wwiseutil` in the future, when it supports playing audio and extracting to `.ogg` or `.mp3` natively in the GUI. If you knew how to, you could easily turn the following steps into a `batch` executable that you could drag a folder of `.wem` files to convert.
+
+1. Download and extract [ww2ogg](https://github.com/hcs64/ww2ogg/releases). The main things you'll need from the archive is `ww2ogg.exe` and `packed_codebooks_aoTuV_603.bin`.
+2. Copy both files above into the directory where your `.wem`s were unpacked.
+3. Open up the command prompt and `cd` into this directory.
+4. For each `N.wem` run the following command `ww2ogg N.wem --pcb packed_codebooks_aoTuV_603.bin`
+
+The wem will be output to that directory as a playable `.ogg`, which you could listen to with a program like [Audacity](https://www.audacityteam.org/download/) or [VLC](https://www.videolan.org/vlc/download-windows.html)

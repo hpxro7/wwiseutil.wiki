@@ -22,6 +22,12 @@ The `wwiseutil` tool can be used to inspect, extract and modify these containers
 
 The assets are now available in the created chunk folders. From a given extracted chunk folder, audio assets can generally be found in `chunkN\sound\wwise\Windows`.
 
+## Mapping In-Game Audio to Assets
+
+An ongoing project to map `.bnk` and `.pck` files and the wems inside them to labelled in-game audio can be found in this [spreadsheet](https://docs.google.com/spreadsheets/d/10A_YEfm7KV0ATw7uD-3_o_ZOGSlGXtzWWMGXKs_neYM/edit#gid=1168572388). Thanks to **elliotbw** and **Asterisk** for creating and moderating this spreadsheet. Thanks also to the following contributors who worked on this labeling project: _NaGel, ThePlotHole, JunkBunny_.
+
+In general monster, environmental, weapon and voice audio live in `.bnk` files. Larger audio assets like background music live in `.pck` files.
+
 ## Replacing Audio
 
 ### Preparing Custom Audio
